@@ -6,7 +6,7 @@ KhataLens is a smart udhaar (credit) ledger for India's kirana stores. The shopk
 
 Built solo in 48 hours for **Rack It Up 2026** (theme: *Local Business & Commerce*).
 
-- **Live app:** https://khatalens.vercel.app
+- **Live app:** https://khatalens-app.vercel.app
 - **Try it in 30 seconds:** open the link, tap **Explore with a demo shop**, then **Scan khata page → Try a sample page**.
 
 ## Who it's for
