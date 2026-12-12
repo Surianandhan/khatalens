@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #1f2a6b;
+  --color-ink-50: #eef0fa;
+  --color-ink-100: #dde2f4;
+  --color-ink-200: #bcc5ea;
+  --color-ink-600: #27348a;
+  --color-ink-800: #161e52;
+  --color-ink-900: #0e1440;
+  --color-marigold: #f2a900;
+  --color-marigold-50: #fff7df;
+  --color-marigold-600: #c98a00;
+  --color-due: #c2410c;
+  --color-due-50: #fff1ea;
+  --color-paid: #15803d;
+  --color-paid-50: #eaf7ef;
+  --color-rule: #dce6f5;
+  --color-muted: #5b6280;
+  --font-display: "Baloo 2", "Baloo Thambi 2", system-ui, sans-serif;
+  --font-sans: "Inter", "Baloo Thambi 2", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Tamil", "Noto Sans Devanagari", sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-ink-50 text-ink-900 antialiased;
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+:lang(ta) body,
+.lang-ta {
+  font-family: "Baloo Thambi 2", var(--font-sans);
+}
+
+/* The ruled-notebook motif used behind ledgers. */
+.ruled {
+  background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 47px, var(--color-rule) 47px, var(--color-rule) 48px);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes scan {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(100%); }
+}
+.scanline {
+  animation: scan 1.6s ease-in-out infinite alternate;
+}
+
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgb(194 65 12 / 0.45); }
+  100% { box-shadow: 0 0 0 28px rgb(194 65 12 / 0); }
+}
+.recording {
+  animation: pulse-ring 1.2s ease-out infinite;
+}
+
+@keyframes toast-in {
+  from { transform: translateY(12px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+.toast {
+  animation: toast-in 0.2s ease-out;
+}
